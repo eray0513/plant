@@ -1,0 +1,6 @@
+from sense_hat import SenseHat
+import time
+
+sense_hat = SenseHat()
+sense_hat.clear()
+
